@@ -1,4 +1,6 @@
-Welcome to the Remete2 wiki!
+# Welcome to the Remete2 wiki!
 
-Ugrás a magyar dokumentációhoz:
-[Magyar dokumentáció (pages in Hungarian)](https://github.com/ha3flt/remete2/wiki/Hungarian_documentation)
+| Hungarian documentation | Link |
+| --- | --- |
+| A README.md fájl magyar fordítása | [A README.md magyarul](https://github.com/ha3flt/remete2/wiki/README.md-%E2%80%90-a-f%C5%91oldal-ford%C3%ADt%C3%A1sa) |
+| A magyar dokumentáció főoldala | [Magyar dokumentáció](https://github.com/ha3flt/remete2/wiki/Magyar-dokument%C3%A1ci%C3%B3-%E2%80%90-f%C5%91oldal) |
