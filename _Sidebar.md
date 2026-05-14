@@ -1,7 +1,7 @@
 [[Remete2 Wiki|https://github.com/ha3flt/remete2/wiki]]
 
 <details open>
-    <summary>English documentation</summary>
+    <summary>English documentation <img width=24px src="https://upload.wikimedia.org/wikipedia/commons/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg" alt="USA flag"/></summary>
     <ul>
         <li>[[README.md (Repo Home)|https://github.com/ha3flt/remete2/]]</li>
         <li><details open>
@@ -17,7 +17,7 @@
 </details>
 
 <details open>
-    <summary>Magyar dokumentáció <i>(Hungarian pages)</i></summary>
+    <summary>Magyar dokumentáció <i>(Hungarian pages)</i> <img width=24px src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Flag_of_Hungary.svg" alt="Hungarian flag"/></summary>
     <ul>
         <li>[[A README.md fájl|https://github.com/ha3flt/remete2/wiki/README.md-%E2%80%90-a-f%C5%91oldal-ford%C3%ADt%C3%A1sa]]</li>
         <li><details>
