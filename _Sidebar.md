@@ -4,7 +4,7 @@ Remete2 Wiki
     <summary>English documentation</summary>
 </details>
 
-<details>
+<details open>
     <summary>Magyar dokumentáció (Hungarian pages)</summary>
     <ul>
         <li>[[Magyar főoldal|Magyar-dokument%C3%A1ci%C3%B3-%E2%80%90-f%C5%91oldal]]</li>
